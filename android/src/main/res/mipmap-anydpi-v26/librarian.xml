@@ -1,0 +1,4 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/librarian_teal"/>
+    <foreground android:drawable="@drawable/librarian_book"/>
+</adaptive-icon>

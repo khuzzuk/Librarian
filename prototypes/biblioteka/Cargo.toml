@@ -1,0 +1,25 @@
+[package]
+name = "librarian-szkic"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+base64 = "0.22"
+encoding_rs = "0.8"
+chrono = {version="0.4",default-features=false,features=["std"]}
+rfd = { version = "0.15", default-features = false }
+image = { version = "0.25", default-features = false, features = ["png", "pnm"] }
+roxmltree = "0.20"
+windows-sys = { version = "0.59", features = ["Win32_UI_Shell","Win32_UI_WindowsAndMessaging","Win32_Foundation","Win32_Storage_FileSystem","Win32_Security_Cryptography"] }
+serde = {version="1",features=["derive"]}
+egui_extras = { version = "0.31", default-features = false }
+anyhow = "1"
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+serde_json = "1"
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow", "accesskit"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
+
+tempfile = "3"
+sha2 = "0.10"
+getrandom = "0.2"
